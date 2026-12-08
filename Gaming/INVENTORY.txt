@@ -45,3 +45,4 @@ Gaming domain database inventory
 
 - `gaming-core.lst`: 303 unique domains
 - `gaming-extended-with-cdn.lst`: 341 unique domains
+- Generated client formats: 303 core domains each
