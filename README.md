@@ -69,23 +69,6 @@
 # Прямые ссылки на списки
 Все ссылки спрятаны под спойлеры — нажмите на нужный список, чтобы раскрыть его.
 
-<details>
-  <summary>Gaming</summary>
-
-- [README](Gaming/README.md)
-- [RAW](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-core.lst)
-- [RAW with CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-extended-with-cdn.lst)
-- [Dnsmasq nfset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-nfset.lst)
-- [Dnsmasq ipset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-ipset.lst)
-- [ClashX](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-clashx.lst)
-- [Kvas](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-kvas.lst)
-- [Mikrotik](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-mikrotik-fwd.lst)
-- [Sing-box JSON](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-sing-box.json)
-- [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming.srs)
-- [MRS domain](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming_domain.mrs)
-- [Xray geosite.dat](https://github.com/NotMephisto/allow-domains/releases/latest/download/geosite.dat) — geosite:gaming
-
-</details>
 
 
 Общий файл для Xray [geosite.dat](https://github.com/itdoginfo/allow-domains/releases/latest/download/geosite.dat)
