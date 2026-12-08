@@ -27,6 +27,14 @@ The domain lists combine maintained community datasets with official vendor docu
 
 The target environment is OpenWrt 25.12.6 with PBR 1.2.2-r20, fw4/nftables, and dnsmasq nftset. The documentation intentionally avoids options available only in newer PBR versions.
 
+## Podkop compatibility
+
+Podkop supports local and remote domain lists. For remote lists, use the source [Sing-box JSON](../../../Gaming/gaming-sing-box.json) or the published [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming.srs); the plain [RAW list](../../../Gaming/gaming-core.lst) can be imported as a text list.
+
+- [Podkop documentation](https://podkop.net/docs/)
+- [List options in the Podkop configuration](https://github.com/itdoginfo/podkop/blob/main/podkop/files/etc/config/podkop)
+- [Local and remote list handlers](https://github.com/itdoginfo/podkop/blob/main/podkop/files/usr/bin/podkop#L1110-L1170)
+
 ## Curation decisions
 
 1. Prefer platform- and publisher-owned domains, plus service-specific root domains found in maintained community lists.
