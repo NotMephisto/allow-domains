@@ -42,10 +42,7 @@ For convenience, lists are divided into categories, services, and countries.
 - Google Meet
 
 ## Gaming services
-- [RAW — core list](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-core.lst)
-- [RAW — list with CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-extended-with-cdn.lst)
-- [Categories](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Categories)
-- [Services](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Services)
+See the [Gaming README](Gaming/README.md) for the full list.
 
 ## Countries
 ### Russia
@@ -74,12 +71,23 @@ A list of resources blocked in Ukraine. The lists are sourced from https://uabla
 # Direct links to lists
 All links are hidden in collapsible sections — expand the section for the list you need.
 
-## Gaming services
-- [README — full gaming services list](Gaming/README.md)
-- [RAW — core list](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-core.lst)
-- [RAW — list with CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-extended-with-cdn.lst)
-- [Categories](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Categories)
-- [Services](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Services)
+<details>
+  <summary>Gaming</summary>
+
+- [README](Gaming/README.md)
+- [RAW](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-core.lst)
+- [RAW with CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-extended-with-cdn.lst)
+- [Dnsmasq nfset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-nfset.lst)
+- [Dnsmasq ipset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-ipset.lst)
+- [ClashX](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-clashx.lst)
+- [Kvas](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-kvas.lst)
+- [Mikrotik](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-mikrotik-fwd.lst)
+- [Sing-box JSON](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-sing-box.json)
+- [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming.srs)
+- [MRS domain](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming_domain.mrs)
+- [Xray geosite.dat](https://github.com/NotMephisto/allow-domains/releases/latest/download/geosite.dat) — geosite:gaming
+
+</details>
 
 
 The combined Xray file is [geosite.dat](https://github.com/itdoginfo/allow-domains/releases/latest/download/geosite.dat).
