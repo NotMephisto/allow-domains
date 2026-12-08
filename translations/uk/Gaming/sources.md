@@ -27,6 +27,14 @@
 
 Цільове середовище — OpenWrt 25.12.6 із PBR 1.2.2-r20, fw4/nftables і dnsmasq nftset. Документація навмисно не використовує параметри, які з'явилися лише в новіших версіях PBR.
 
+## Сумісність із Podkop
+
+Podkop підтримує локальні та віддалені списки доменів. Для віддалених списків можна використовувати вихідний [Sing-box JSON](../../../Gaming/gaming-sing-box.json) або опублікований [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming.srs); звичайний [RAW-список](../../../Gaming/gaming-core.lst) підходить для імпорту як текстовий список.
+
+- [Документація Podkop](https://podkop.net/docs/)
+- [Параметри списків у конфігурації Podkop](https://github.com/itdoginfo/podkop/blob/main/podkop/files/etc/config/podkop)
+- [Обробники локальних і віддалених списків](https://github.com/itdoginfo/podkop/blob/main/podkop/files/usr/bin/podkop#L1110-L1170)
+
 ## Принципи відбору
 
 1. Перевага надається доменам платформ і видавців, а також кореневим доменам окремих сервісів із наборів, які підтримує спільнота.
