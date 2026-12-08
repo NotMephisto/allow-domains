@@ -42,10 +42,7 @@
 - Google Meet
 
 ## Ігрові сервіси
-- [RAW — основний список](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-core.lst)
-- [RAW — список із CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-extended-with-cdn.lst)
-- [Категорії](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Categories)
-- [Сервіси](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Services)
+Повний перелік — у [Gaming README](Gaming/README.md).
 
 ## Країни
 ### Росія
@@ -74,12 +71,23 @@
 # Прямі посилання на списки
 Усі посилання приховано в розгортних блоках — відкрийте потрібний блок, щоб побачити список.
 
-## Ігрові сервіси
-- [README — повний список ігрових сервісів](Gaming/README.md)
-- [RAW — основний список](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-core.lst)
-- [RAW — список із CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-extended-with-cdn.lst)
-- [Категорії](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Categories)
-- [Сервіси](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Services)
+<details>
+  <summary>Gaming</summary>
+
+- [README](Gaming/README.md)
+- [RAW](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-core.lst)
+- [RAW with CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-extended-with-cdn.lst)
+- [Dnsmasq nfset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-nfset.lst)
+- [Dnsmasq ipset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-ipset.lst)
+- [ClashX](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-clashx.lst)
+- [Kvas](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-kvas.lst)
+- [Mikrotik](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-mikrotik-fwd.lst)
+- [Sing-box JSON](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-sing-box.json)
+- [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming.srs)
+- [MRS domain](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming_domain.mrs)
+- [Xray geosite.dat](https://github.com/NotMephisto/allow-domains/releases/latest/download/geosite.dat) — geosite:gaming
+
+</details>
 
 
 Спільний файл для Xray — [geosite.dat](https://github.com/itdoginfo/allow-domains/releases/latest/download/geosite.dat).
