@@ -145,6 +145,22 @@
 </details>
 
 <details>
+  <summary>Gaming</summary>
+
+- [Dnsmasq nfset](gaming-dnsmasq-nfset.lst)
+- [Dnsmasq ipset](gaming-dnsmasq-ipset.lst)
+- [ClashX](gaming-clashx.lst)
+- [Kvas](gaming-kvas.lst)
+- [Mikrotik](gaming-mikrotik-fwd.lst)
+- [Sing-box JSON](gaming-sing-box.json)
+- [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming.srs)
+- [MRS domain](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming_domain.mrs)
+- [Xray geosite.dat](https://github.com/NotMephisto/allow-domains/releases/latest/download/geosite.dat)
+- geosite:gaming
+
+</details>
+
+<details>
   <summary>Block</summary>
 
 - [RAW](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Categories/block.lst)
