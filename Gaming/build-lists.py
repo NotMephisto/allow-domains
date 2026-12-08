@@ -157,3 +157,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Keep generated category and aggregate files reproducible from Services/.
