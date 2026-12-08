@@ -2,7 +2,7 @@ name: Sort domain lists
 
 on:
   push:
-    branches: [main]
+    branches: [main, "feat/**"]
     paths:
       - 'Categories/*.lst'
       - 'Services/*.lst'
