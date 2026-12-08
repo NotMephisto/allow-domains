@@ -75,7 +75,7 @@ A list of resources blocked in Ukraine. The lists are sourced from https://uabla
 All links are hidden in collapsible sections — expand the section for the list you need.
 
 ## Gaming services
-- [README — full gaming services list](https://github.com/NotMephisto/allow-domains/blob/main/Gaming/README.md)
+- [README — full gaming services list](Gaming/README.md)
 - [RAW — core list](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-core.lst)
 - [RAW — list with CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-extended-with-cdn.lst)
 - [Categories](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Categories)
