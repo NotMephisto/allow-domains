@@ -74,7 +74,7 @@
 Все ссылки спрятаны под спойлеры — нажмите на нужный список, чтобы раскрыть его.
 
 ## Игровые сервисы
-- [README — полный список игровых сервисов](https://github.com/NotMephisto/allow-domains/blob/main/Gaming/README.md)
+- [README — полный список игровых сервисов](Gaming/README.md)
 - [RAW — основной список](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-core.lst)
 - [RAW — список с CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-extended-with-cdn.lst)
 - [Категории](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Categories)
