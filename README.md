@@ -147,16 +147,18 @@
 <details>
   <summary>Gaming</summary>
 
-- [Dnsmasq nfset](gaming-dnsmasq-nfset.lst)
-- [Dnsmasq ipset](gaming-dnsmasq-ipset.lst)
-- [ClashX](gaming-clashx.lst)
-- [Kvas](gaming-kvas.lst)
-- [Mikrotik](gaming-mikrotik-fwd.lst)
-- [Sing-box JSON](gaming-sing-box.json)
+- [README](Gaming/README.md)
+- [RAW](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-core.lst)
+- [RAW with CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-extended-with-cdn.lst)
+- [Dnsmasq nfset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-nfset.lst)
+- [Dnsmasq ipset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-ipset.lst)
+- [ClashX](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-clashx.lst)
+- [Kvas](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-kvas.lst)
+- [Mikrotik](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-mikrotik-fwd.lst)
+- [Sing-box JSON](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-sing-box.json)
 - [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming.srs)
 - [MRS domain](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming_domain.mrs)
-- [Xray geosite.dat](https://github.com/NotMephisto/allow-domains/releases/latest/download/geosite.dat)
-- geosite:gaming
+- [Xray geosite.dat](https://github.com/NotMephisto/allow-domains/releases/latest/download/geosite.dat) — geosite:gaming
 
 </details>
 
