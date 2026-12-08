@@ -37,6 +37,22 @@
 - YouTube
 - Google Meet
 
+## Игровые сервисы
+
+Отдельная база игровых доменов для маршрутизации через WAN. Она находится в `Gaming/`, чтобы игровые записи не попадали автоматически в существующие списки Russia/Ukraine и генерацию Sing-box, Mihomo и Xray.
+
+- [Основной список (303 домена)](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-core.lst)
+- [Расширенный список с CDN (341 домен)](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-extended-with-cdn.lst)
+- [Дополнительные CDN-хосты (38 доменов, опционально)](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/Optional/CDN_Optional.lst)
+- [Игровые категории](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Categories)
+- [Игровые платформы и игры](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Services)
+- [Индекс доменов](https://github.com/NotMephisto/allow-domains/blob/main/Gaming/domain-index.csv)
+- [Документация по PBR и ограничениям](https://github.com/NotMephisto/allow-domains/blob/main/Gaming/README.md)
+- [Документация по игровым портам](https://github.com/NotMephisto/allow-domains/blob/main/Gaming/gameplay-ports.md)
+- [Источники и методология](https://github.com/NotMephisto/allow-domains/blob/main/Gaming/sources.md)
+
+Основной список предназначен для доменной политики PBR с интерфейсом WAN. CDN-хосты вынесены отдельно: DNS-to-nftset маршрутизация работает по IP-адресам, поэтому общий IP CDN может затронуть трафик других сервисов. Игровые порты и динамические IP-серверы требуют отдельной проверки.
+
 ## Страны
 ### Россия
 Есть два списка: один - для пользователей в России, другой - для тех, кто находится за её пределами
