@@ -4,6 +4,7 @@
 import argparse
 import csv
 import io
+import json
 import re
 import sys
 from pathlib import Path
@@ -99,6 +100,26 @@ def expected_outputs() -> dict[Path, str]:
     outputs[ROOT / "gaming-core.lst"] = "\n".join(core_list) + "\n"
     outputs[ROOT / "gaming-extended-with-cdn.lst"] = "\n".join(extended_list) + "\n"
 
+    outputs[ROOT / "gaming-dnsmasq-nfset.lst"] = "".join(
+        f"nftset=/{domain}/4#inet#fw4#vpn_domains\n" for domain in core_list
+    )
+    outputs[ROOT / "gaming-dnsmasq-ipset.lst"] = "".join(
+        f"ipset=/{domain}/vpn_domains\n" for domain in core_list
+    )
+    outputs[ROOT / "gaming-clashx.lst"] = "".join(
+        f"DOMAIN-SUFFIX,{domain}\n" for domain in core_list
+    )
+    outputs[ROOT / "gaming-kvas.lst"] = "\n".join(core_list) + "\n"
+    outputs[ROOT / "gaming-mikrotik-fwd.lst"] = "".join(
+        f"/ip dns static add name={domain} type=FWD address-list=allow-domains "
+        f"match-subdomain=yes forward-to=localhost\n"
+        for domain in core_list
+    )
+    outputs[ROOT / "gaming-sing-box.json"] = json.dumps(
+        {"version": 3, "rules": [{"domain_suffix": core_list}]},
+        indent=4,
+    ) + "\n"
+
     index_path = ROOT / "domain-index.csv"
     index_buffer = io.StringIO(newline="")
     writer = csv.writer(index_buffer, lineterminator="\n")
@@ -118,6 +139,7 @@ def expected_outputs() -> dict[Path, str]:
         "",
         f"- `gaming-core.lst`: {len(core_list)} unique domains",
         f"- `gaming-extended-with-cdn.lst`: {len(extended_list)} unique domains",
+        f"- Generated client formats: {len(core_list)} core domains each",
     ])
     outputs[ROOT / "INVENTORY.txt"] = "\n".join(inventory) + "\n"
     return outputs
