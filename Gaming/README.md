@@ -9,6 +9,8 @@
 - [Дополнительные CDN-домены](Optional/CDN_Optional.lst)
 - [Индекс доменов](domain-index.csv)
 - [Источники](sources.md)
+
+# Форматы
 - [Dnsmasq nfset](gaming-dnsmasq-nfset.lst)
 - [Dnsmasq ipset](gaming-dnsmasq-ipset.lst)
 - [ClashX](gaming-clashx.lst)
@@ -17,4 +19,4 @@
 - [Sing-box JSON](gaming-sing-box.json)
 - [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming.srs)
 - [MRS domain](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming_domain.mrs)
-- [Xray geosite.dat](https://github.com/NotMephisto/allow-domains/releases/latest/download/geosite.dat) — geosite:gaming
+- [Xray geosite.dat](https://github.com/NotMephisto/allow-domains/releases/latest/download/geosite.dat)
