@@ -315,12 +315,14 @@ if __name__ == '__main__':
     russia_inside = lines_from_file('Russia/inside-raw.lst')
     russia_outside = lines_from_file('Russia/outside-raw.lst')
     ukraine_inside = lines_from_file('Ukraine/inside-raw.lst')
+    gaming_domains = lines_from_file('Gaming/gaming-core.lst')
     srs_rule('russia_inside', [{"domain_suffix": russia_inside}])
     srs_rule('russia_outside', [{"domain_suffix": russia_outside}])
     srs_rule('ukraine_inside', [{"domain_suffix": ukraine_inside}])
+    srs_rule('gaming', [{"domain_suffix": gaming_domains}])
 
     # Sing-box categories
-    directories = ['Categories', 'Services']
+    directories = ['Categories', 'Services', 'Gaming/Categories', 'Gaming/Services']
     generate_srs_for_categories(directories)
 
     # Sing-box subnets + domains
@@ -349,9 +351,10 @@ if __name__ == '__main__':
     compile_mrs(mrs_russia_inside, 'russia_inside_domain')
     compile_mrs(mrs_russia_outside, 'russia_outside_domain')
     compile_mrs(mrs_ukraine_inside, 'ukraine_inside_domain')
+    compile_mrs(to_mrs(gaming_domains), 'gaming_domain')
 
     # Mihomo categories
-    for directory in ['Categories', 'Services']:
+    for directory in directories:
         for filename in os.listdir(directory):
             file_path = os.path.join(directory, filename)
             if os.path.isfile(file_path):
@@ -368,5 +371,6 @@ if __name__ == '__main__':
     prepare_dat_domains(russia_inside, 'russia-inside', directories)
     prepare_dat_domains(russia_outside, 'russia-outside')
     prepare_dat_domains(ukraine_inside, 'ukraine-inside')
+    prepare_dat_domains(gaming_domains, 'gaming', directories)
     prepare_dat_combined(directories)
     generate_dat_domains()
