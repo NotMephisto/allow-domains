@@ -1,21 +1,21 @@
-# Gameplay port reference
+# Справочник игровых портов
 
-These documented ports are reference information only. They are **not** included in the domain lists and are not a ready-to-apply PBR policy or firewall ruleset.
+Указанные порты приведены только для справки. Они **не входят** в доменные списки и не являются готовой политикой PBR или набором правил межсетевого экрана.
 
-| Service | Documented ports | Context |
+| Сервис | Документированные порты | Контекст |
 |---|---|---|
-| Steam client / gameplay | UDP 27000–27250; Steam also documents TCP/UDP ranges for client and server services | Broad Steam networking guidance; not unique to Steam traffic. |
-| Steamworks P2P / voice | UDP 3478, 4379, 4380; UDP 27014–27030 | Relevant to Steamworks P2P/voice, not a universal game port profile. |
-| Warframe | UDP 4950, 4955; TCP 6695–6709 | Warframe support documentation. The TCP range is not a substitute for UDP gameplay routing. |
-| GTA Online / Rockstar | UDP 6672, 61455–61458 | Rockstar PC connectivity guidance. NAT/P2P behavior may require additional diagnosis. |
-| Xbox GDK / Teredo | UDP 500, 3544, 4500 | Microsoft GDK development/test networking, not a universal consumer Xbox gameplay profile. |
-| GeForce NOW native app | UDP 49003, 49004, 49005; TCP/UDP 49006 | NVIDIA native-app networking guidance; browser streaming may differ. |
+| Клиент Steam / игровой процесс | UDP 27000–27250; Steam также документирует диапазоны TCP/UDP для клиентских сервисов и серверов | Общие рекомендации по сетевому взаимодействию Steam; порты не являются уникальными для трафика Steam. |
+| Steamworks P2P / голосовая связь | UDP 3478, 4379, 4380; UDP 27014–27030 | Относится к P2P/голосовым функциям Steamworks, а не к универсальному профилю игровых портов. |
+| Warframe | UDP 4950, 4955; TCP 6695–6709 | Документация поддержки Warframe. Диапазон TCP не заменяет маршрутизацию игрового UDP-трафика. |
+| GTA Online / Rockstar | UDP 6672, 61455–61458 | Рекомендации Rockstar по подключению на ПК. Для диагностики NAT/P2P могут потребоваться дополнительные проверки. |
+| Xbox GDK / Teredo | UDP 500, 3544, 4500 | Сетевые требования Microsoft GDK для разработки и тестирования, а не универсальный профиль для обычного использования Xbox. |
+| Приложение GeForce NOW | UDP 49003, 49004, 49005; TCP/UDP 49006 | Рекомендации NVIDIA для нативного приложения; потоковая передача через браузер может отличаться. |
 
-## Why ports are separate
+## Почему порты вынесены отдельно
 
-- PBR `dest_port` matches numeric destination ports. Vendor documentation can describe local ports, listener ports, inbound requirements, or both directions; do not translate those blindly into one outbound PBR rule.
-- Routing every connection on a shared game port through WAN may affect unrelated applications.
-- Dynamic servers, relay infrastructure, direct-IP sessions and P2P can fall outside domain lists.
-- Domain-based routing and port-based routing solve different coverage gaps and should be tested independently.
+- PBR `dest_port` сопоставляет числовые порты назначения. Документация производителей может описывать локальные порты, порты прослушивания, требования к входящим соединениям или оба направления. Не следует без проверки превращать их в одно исходящее правило PBR.
+- Маршрутизация всех соединений через WAN по общему игровому порту может затронуть другие приложения.
+- Динамические серверы, ретрансляторы, прямые IP-соединения и P2P могут не попадать в доменные списки.
+- Маршрутизация по доменам и по портам покрывает разные сценарии; их следует проверять независимо.
 
-References: [Steam networking](https://help.steampowered.com/en/faqs/view/2EA8-4D75-DA21-31EB), [Warframe ports](https://www.warframe.com/en/portinuse), [Warframe firewall guidance](https://www.warframe.com/en/firewall), [Rockstar GTA Online ports](https://support.rockstargames.com/articles/52C2oBx4yUOClVNK6enH8z/grand-theft-auto-online-pc-connection-troubleshooting), [Microsoft GDK network](https://learn.microsoft.com/en-us/gaming/gdk/docs/gdk-dev/console-dev/dev-kits/settings/configure-dev-network), [NVIDIA GeForce NOW ports](https://nvidia.custhelp.com/app/answers/detail/a_id/5482/kw/displays).
+Источники: [сеть Steam](https://help.steampowered.com/en/faqs/view/2EA8-4D75-DA21-31EB), [порты Warframe](https://www.warframe.com/en/portinuse), [рекомендации Warframe по межсетевому экрану](https://www.warframe.com/en/firewall), [подключение GTA Online на ПК](https://support.rockstargames.com/articles/52C2oBx4yUOClVNK6enH8z/grand-theft-auto-online-pc-connection-troubleshooting), [сеть Microsoft GDK](https://learn.microsoft.com/en-us/gaming/gdk/docs/gdk-dev/console-dev/dev-kits/settings/configure-dev-network), [порты GeForce NOW](https://nvidia.custhelp.com/app/answers/detail/a_id/5482/kw/displays).
