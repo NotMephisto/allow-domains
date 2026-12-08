@@ -11,19 +11,9 @@ DEFAULT_PATTERNS = [
 ]
 
 
-def sort_group(group: list[str], filename: str) -> list[str]:
-    unique: dict[str, str] = {}
-    for line in group:
-        key = line.casefold()
-        duplicate = unique.get(key)
-        if duplicate is not None:
-            print(f"Duplicate found in {filename}: {line} (duplicate of {duplicate})")
-        unique[key] = line
-    return sorted(unique.values(), key=str.casefold)
-
-
 def sort_content(original: str, filename: str = "<input>") -> str:
     lines = original.splitlines()
+
     groups: list[list[str]] = [[]]
     for line in lines:
         stripped = line.strip()
@@ -38,7 +28,15 @@ def sort_content(original: str, filename: str = "<input>") -> str:
 
     out_lines: list[str] = []
     for i, group in enumerate(groups):
-        out_lines.extend(sort_group(group, filename))
+        unique: dict[str, str] = {}
+        for line in group:
+            key = line.casefold()
+            duplicate = unique.get(key)
+            if duplicate is not None:
+                print(f"Duplicate found in {filename}: {line} (duplicate of {duplicate})")
+            unique[key] = line
+        unique_sorted = sorted(unique.values(), key=str.casefold)
+        out_lines.extend(unique_sorted)
         if i != len(groups) - 1:
             out_lines.append("")
 
@@ -79,8 +77,8 @@ def main() -> None:
     if changed_files:
         label = "Not sorted" if args.check else "Sorted"
         print(f"{label}:")
-        for filename in changed_files:
-            print(f" - {filename}")
+        for f in changed_files:
+            print(f" - {f}")
         if args.check:
             sys.exit(1)
     else:
