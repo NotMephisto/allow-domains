@@ -75,7 +75,7 @@
 Усі посилання приховано в розгортних блоках — відкрийте потрібний блок, щоб побачити список.
 
 ## Ігрові сервіси
-- [README — повний список ігрових сервісів](https://github.com/NotMephisto/allow-domains/blob/main/Gaming/README.md)
+- [README — повний список ігрових сервісів](Gaming/README.md)
 - [RAW — основний список](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-core.lst)
 - [RAW — список із CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/main/Gaming/gaming-extended-with-cdn.lst)
 - [Категорії](https://github.com/NotMephisto/allow-domains/tree/main/Gaming/Categories)
