@@ -8,7 +8,9 @@
 - [Сервіси](../../../Gaming/Services/)
 - [Додаткові CDN-домени](../../../Gaming/Optional/CDN_Optional.lst)
 - [Індекс доменів](../../../Gaming/domain-index.csv)
-- [Джерела](sources.md)
+- [Джерела](../../../Gaming/sources.md)
+
+# Формати
 - [Dnsmasq nfset](../../../Gaming/gaming-dnsmasq-nfset.lst)
 - [Dnsmasq ipset](../../../Gaming/gaming-dnsmasq-ipset.lst)
 - [ClashX](../../../Gaming/gaming-clashx.lst)

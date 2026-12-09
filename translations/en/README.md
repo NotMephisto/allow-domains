@@ -4,7 +4,6 @@ Help internet providers cope with network equipment shortages: block resources o
 
 Let foreign services know that nobody needs their resources and that we can block them ourselves!
 
-Language: [Русский](../../README.md) · [Українська](../uk/README.md) · **English**
 
 # List formats
 - Dnsmasq nfset. For Dnsmasq in nftables set format (OpenWrt >=23.05): `nftset=/showip.net/4#inet#fw4#vpn_domains`
@@ -42,7 +41,7 @@ For convenience, lists are divided into categories, services, and countries.
 - Google Meet
 
 ## Gaming services
-See the [Gaming README](Gaming/README.md) for the full list.
+See the [Gaming README](../../Gaming/README.md) for the full list.
 
 ## Countries
 ### Russia
@@ -71,27 +70,7 @@ A list of resources blocked in Ukraine. The lists are sourced from https://uabla
 # Direct links to lists
 All links are hidden in collapsible sections — expand the section for the list you need.
 
-<details>
-  <summary>Gaming</summary>
-
-- [README](Gaming/README.md)
-- [RAW](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-core.lst)
-- [RAW with CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-extended-with-cdn.lst)
-- [Dnsmasq nfset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-nfset.lst)
-- [Dnsmasq ipset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-ipset.lst)
-- [ClashX](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-clashx.lst)
-- [Kvas](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-kvas.lst)
-- [Mikrotik](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-mikrotik-fwd.lst)
-- [Sing-box JSON](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-sing-box.json)
-- [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming.srs)
-- [MRS domain](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming_domain.mrs)
-- [Xray geosite.dat](https://github.com/NotMephisto/allow-domains/releases/latest/download/geosite.dat) — geosite:gaming
-
-</details>
-
-
 The combined Xray file is [geosite.dat](https://github.com/itdoginfo/allow-domains/releases/latest/download/geosite.dat).
-
 <details>
   <summary>Russia inside</summary>
 
@@ -143,6 +122,24 @@ The combined Xray file is [geosite.dat](https://github.com/itdoginfo/allow-domai
 - [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/anime.srs)
 - [MRS domain](https://github.com/NotMephisto/allow-domains/releases/latest/download/anime_domain.mrs)
 - geosite:russia-inside@anime
+
+</details>
+
+<details>
+  <summary>Gaming</summary>
+
+- [README](../../Gaming/README.md)
+- [RAW](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-core.lst)
+- [RAW with CDN](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-extended-with-cdn.lst)
+- [Dnsmasq nfset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-nfset.lst)
+- [Dnsmasq ipset](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-dnsmasq-ipset.lst)
+- [ClashX](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-clashx.lst)
+- [Kvas](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-kvas.lst)
+- [Mikrotik](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-mikrotik-fwd.lst)
+- [Sing-box JSON](https://raw.githubusercontent.com/NotMephisto/allow-domains/refs/heads/main/Gaming/gaming-sing-box.json)
+- [SRS](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming.srs)
+- [MRS domain](https://github.com/NotMephisto/allow-domains/releases/latest/download/gaming_domain.mrs)
+- [Xray geosite.dat](https://github.com/NotMephisto/allow-domains/releases/latest/download/geosite.dat) — geosite:gaming
 
 </details>
 

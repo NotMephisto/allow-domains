@@ -8,7 +8,9 @@ Language: [Русский](../../../Gaming/README.md) · [Українська](
 - [Services](../../../Gaming/Services/)
 - [Additional CDN domains](../../../Gaming/Optional/CDN_Optional.lst)
 - [Domain index](../../../Gaming/domain-index.csv)
-- [Sources](sources.md)
+- [Sources](../../../Gaming/sources.md)
+
+# Formats
 - [Dnsmasq nfset](../../../Gaming/gaming-dnsmasq-nfset.lst)
 - [Dnsmasq ipset](../../../Gaming/gaming-dnsmasq-ipset.lst)
 - [ClashX](../../../Gaming/gaming-clashx.lst)
