@@ -142,6 +142,13 @@ def compile_srs(data, name, json_dir='JSON', srs_dir='SRS'):
 def srs_rule(name, rules):
     compile_srs({"version": 3, "rules": rules}, name)
 
+def list_output_name(directory, filename, directories):
+    name = Path(filename).stem
+    if sum((Path(other) / filename).is_file() for other in directories) > 1:
+        return f"{directory.replace('/', '_')}_{name}"
+    return name
+
+
 def generate_srs_for_categories(directories):
     exclude = {"meta", "twitter", "discord", "telegram", "hetzner", "ovh", "digitalocean", "cloudfront", "roblox", "google_meet"}
 
@@ -152,7 +159,7 @@ def generate_srs_for_categories(directories):
             file_path = os.path.join(directory, filename)
             if os.path.isfile(file_path):
                 domains = lines_from_file(file_path)
-                name = os.path.splitext(filename)[0]
+                name = list_output_name(directory, filename, directories)
                 srs_rule(name, [{"domain_suffix": domains}])
 
 
@@ -170,7 +177,7 @@ def prepare_dat_domains(domains, output_name, dirs=None):
             if not os.path.isfile(file_path):
                 continue
 
-            attribute = os.path.splitext(filename)[0].replace('_', '-')
+            attribute = list_output_name(directory, filename, dirs or [directory]).replace('_', '-')
 
             with open(file_path, 'r', encoding='utf-8') as f:
                 for line in f:
@@ -190,6 +197,7 @@ def prepare_dat_combined(dirs):
     output_lists_directory = 'geosite_data'
     os.makedirs(output_lists_directory, exist_ok=True)
 
+    destinations = set()
     for directory in dirs:
         if not os.path.isdir(directory):
             continue
@@ -199,9 +207,11 @@ def prepare_dat_combined(dirs):
             if not os.path.isfile(source_path):
                 continue
 
-            new_name = os.path.splitext(filename)[0].replace('_', '-')
+            new_name = list_output_name(directory, filename, dirs).replace('_', '-')
             destination_path = os.path.join(output_lists_directory, new_name)
-
+            if destination_path in destinations:
+                raise ValueError(f"Duplicate geosite list name: {destination_path}")
+            destinations.add(destination_path)
             shutil.copyfile(source_path, destination_path)
  
 def parse_geosite_line(line):
@@ -322,7 +332,9 @@ if __name__ == '__main__':
     srs_rule('gaming', [{"domain_suffix": gaming_domains}])
 
     # Sing-box categories
-    directories = ['Categories', 'Services', 'Gaming/Categories', 'Gaming/Services']
+    russia_directories = ['Categories', 'Services']
+    gaming_directories = ['Gaming/Categories', 'Gaming/Services']
+    directories = russia_directories + gaming_directories
     generate_srs_for_categories(directories)
 
     # Sing-box subnets + domains
@@ -359,7 +371,7 @@ if __name__ == '__main__':
             file_path = os.path.join(directory, filename)
             if os.path.isfile(file_path):
                 domains = to_mrs(lines_from_file(file_path))
-                name = os.path.splitext(filename)[0]
+                name = list_output_name(directory, filename, directories)
                 compile_mrs(domains, f'{name}_domain')
 
     # Mihomo subnets
@@ -368,9 +380,9 @@ if __name__ == '__main__':
         compile_mrs(subnets, f'{service}_ipcidr', behavior='ipcidr')
 
     # Xray domains
-    prepare_dat_domains(russia_inside, 'russia-inside', directories)
+    prepare_dat_domains(russia_inside, 'russia-inside', russia_directories)
     prepare_dat_domains(russia_outside, 'russia-outside')
     prepare_dat_domains(ukraine_inside, 'ukraine-inside')
-    prepare_dat_domains(gaming_domains, 'gaming', directories)
+    prepare_dat_domains(gaming_domains, 'gaming', gaming_directories)
     prepare_dat_combined(directories)
     generate_dat_domains()

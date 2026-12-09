@@ -11,6 +11,7 @@ on:
       - 'sort-lists.py'
   pull_request:
     paths:
+      - 'convert.py'
       - 'Categories/*.lst'
       - 'Services/*.lst'
       - 'Gaming/**/*.lst'
@@ -37,6 +38,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Check Python syntax
+        run: python3 -m py_compile convert.py Gaming/build-lists.py sort-lists.py
 
       - name: Verify lists are sorted
         run: python3 sort-lists.py --check

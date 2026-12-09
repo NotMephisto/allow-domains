@@ -100,12 +100,12 @@ def expected_outputs() -> dict[Path, str]:
     outputs[ROOT / "gaming-core.lst"] = "\n".join(core_list) + "\n"
     outputs[ROOT / "gaming-extended-with-cdn.lst"] = "\n".join(extended_list) + "\n"
 
-    outputs[ROOT / "gaming-dnsmasq-nfset.lst"] = "".join(
+    outputs[ROOT / "gaming-dnsmasq-nfset.lst"] = "".join(sorted(
         f"nftset=/{domain}/4#inet#fw4#vpn_domains\n" for domain in core_list
-    )
-    outputs[ROOT / "gaming-dnsmasq-ipset.lst"] = "".join(
+    ))
+    outputs[ROOT / "gaming-dnsmasq-ipset.lst"] = "".join(sorted(
         f"ipset=/{domain}/vpn_domains\n" for domain in core_list
-    )
+    ))
     outputs[ROOT / "gaming-clashx.lst"] = "".join(
         f"DOMAIN-SUFFIX,{domain}\n" for domain in core_list
     )
@@ -180,4 +180,3 @@ def main() -> int:
 if __name__ == "__main__":
     raise SystemExit(main())
 
-# Keep generated category and aggregate files reproducible from Services/.
