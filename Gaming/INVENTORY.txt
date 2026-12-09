@@ -1,0 +1,48 @@
+Gaming domain database inventory
+
+- `Categories/Anti_Cheat.lst`: 6 domains
+- `Categories/Cloud_Gaming.lst`: 3 domains
+- `Categories/Console_Platforms.lst`: 52 domains
+- `Categories/Game_Services.lst`: 207 domains
+- `Categories/Launchers.lst`: 72 domains
+- `Categories/Modding_Community.lst`: 20 domains
+- `Categories/Publishers.lst`: 154 domains
+- `Categories/Storefronts.lst`: 8 domains
+- `Services/Amazon_Games.lst`: 3 domains
+- `Services/Anti_Cheat_and_Network.lst`: 6 domains
+- `Services/Battle_net_Activision.lst`: 11 domains
+- `Services/Battlestate_Tarkov.lst`: 4 domains
+- `Services/Bethesda_ZeniMax.lst`: 8 domains
+- `Services/Bungie_Destiny.lst`: 2 domains
+- `Services/Cloud_Gaming.lst`: 3 domains
+- `Services/EA.lst`: 22 domains
+- `Services/Epic_Games.lst`: 8 domains
+- `Services/Final_Fantasy_XIV.lst`: 2 domains
+- `Services/Forza.lst`: 2 domains
+- `Services/GOG.lst`: 4 domains
+- `Services/Gaijin.lst`: 13 domains
+- `Services/Guild_Wars_2.lst`: 2 domains
+- `Services/HoYoverse.lst`: 9 domains
+- `Services/Itch_io.lst`: 2 domains
+- `Services/MMO_and_Other_Games.lst`: 43 domains
+- `Services/Minecraft.lst`: 5 domains
+- `Services/Modding_Community.lst`: 20 domains
+- `Services/Nintendo.lst`: 34 domains
+- `Services/PC_Stores.lst`: 6 domains
+- `Services/PUBG.lst`: 3 domains
+- `Services/Path_of_Exile.lst`: 2 domains
+- `Services/PlayStation.lst`: 4 domains
+- `Services/Riot_Games.lst`: 27 domains
+- `Services/Roblox.lst`: 7 domains
+- `Services/Steam.lst`: 20 domains
+- `Services/Take_Two_Rockstar_2K.lst`: 4 domains
+- `Services/Ubisoft.lst`: 4 domains
+- `Services/VRChat.lst`: 3 domains
+- `Services/Warframe_Digital_Extremes.lst`: 2 domains
+- `Services/Wargaming.lst`: 10 domains
+- `Services/Xbox.lst`: 14 domains
+- `Optional/CDN_Optional.lst`: 38 optional CDN hostnames
+
+- `gaming-core.lst`: 303 unique domains
+- `gaming-extended-with-cdn.lst`: 341 unique domains
+- Generated client formats: 303 core domains each

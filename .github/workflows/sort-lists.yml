@@ -2,15 +2,20 @@ name: Sort domain lists
 
 on:
   push:
-    branches: [main]
+    branches: [main, "feat/**"]
     paths:
       - 'Categories/*.lst'
       - 'Services/*.lst'
+      - 'Gaming/**/*.lst'
+      - 'Gaming/build-lists.py'
       - 'sort-lists.py'
   pull_request:
     paths:
+      - 'convert.py'
       - 'Categories/*.lst'
       - 'Services/*.lst'
+      - 'Gaming/**/*.lst'
+      - 'Gaming/build-lists.py'
       - 'sort-lists.py'
   workflow_dispatch: {}
 
@@ -34,8 +39,17 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Check Python syntax
+        run: python3 -m py_compile convert.py Gaming/build-lists.py sort-lists.py
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests
+
       - name: Verify lists are sorted
         run: python3 sort-lists.py --check
+
+      - name: Verify generated gaming lists
+        run: python3 Gaming/build-lists.py --check
 
   sort:
     if: github.event_name != 'pull_request'
@@ -52,14 +66,17 @@ jobs:
       - name: Sort lists
         run: python3 sort-lists.py
 
+      - name: Generate gaming lists
+        run: python3 Gaming/build-lists.py
+
       - name: Commit sorted lists
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet; then
+          git add -A
+          if git diff --cached --quiet; then
             echo "Nothing to commit, lists already sorted."
           else
-            git add -A
             git commit -m "chore: sort domain lists [skip ci]"
             git push
           fi
